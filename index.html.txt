@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELIVATE</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Inter',sans-serif;
+background:#000;
+color:#fff;
+text-align:center;
+}
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+}
+nav a{
+color:#fff;
+text-decoration:none;
+margin:0 15px;
+opacity:0.7;
+}
+nav a:hover{opacity:1;}
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+.hero h1{
+font-size:90px;
+font-weight:200;
+letter-spacing:0.3em;
+}
+.hero p{
+margin-top:20px;
+font-size:20px;
+opacity:0.7;
+max-width:600px;
+}
+.btn{
+margin-top:40px;
+padding:15px 40px;
+border-radius:40px;
+border:none;
+background:#fff;
+color:#000;
+font-weight:600;
+cursor:pointer;
+}
+.section{
+padding:120px 20px;
+}
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+.card{
+background:#111;
+padding:30px;
+border-radius:20px;
+border:1px solid #222;
+width:250px;
+}
+.card h3{opacity:0.6;}
+.card .value{
+font-size:40px;
+margin-top:15px;
+}
+form{
+max-width:500px;
+margin:auto;
+}
+input,textarea,select{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+background:#111;
+border:1px solid #222;
+color:#fff;
+border-radius:10px;
+}
+footer{
+padding:50px;
+opacity:0.4;
+}
+</style>
+</head>
+<body>
+
+<nav>
+ELIVATE
+<a href="#system">System</a>
+<a href="#apply">Access</a>
+</nav>
+
+<div class="hero">
+<h1>ELIVATE</h1>
+<p>The Performance Operating System for elite operators.</p>
+<button class="btn" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">
+Apply for Private Access
+</button>
+</div>
+
+<div class="section" id="system">
+<h2>Inside the System</h2>
+<div class="cards">
+<div class="card">
+<h3>Recovery Score</h3>
+<div class="value">87%</div>
+</div>
+<div class="card">
+<h3>Strain Index</h3>
+<div class="value">6.4</div>
+</div>
+<div class="card">
+<h3>Cognitive Readiness</h3>
+<div class="value">High</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Data Over Motivation.</h2>
+<p>Systems compound. Performance is infrastructure.</p>
+</div>
+
+<div class="section" id="apply">
+<h2>Apply for Access</h2>
+<form onsubmit="event.preventDefault();document.getElementById('msg').innerText='Application submitted. If selected, you will receive an invite within 72 hours.';">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<select required>
+<option value="">Primary Role</option>
+<option>Founder</option>
+<option>Athlete</option>
+<option>Executive</option>
+<option>Other</option>
+</select>
+<textarea placeholder="Why do you want access?" required></textarea>
+<button class="btn" type="submit">Submit Application</button>
+</form>
+<p id="msg" style="margin-top:15px;opacity:0.6;"></p>
+</div>
+
+<footer>
+© 2026 ELIVATE • Private Beta
+</footer>
+
+</body>
+</html>
